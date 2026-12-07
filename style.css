@@ -5,3 +5,9 @@ h2{font-size:19px;margin:32px 0 6px}
 p,li{color:#3a3732}
 a{color:#23663a}
 nav{margin-top:40px;font-size:15px}
+.lead{font-size:19px;color:#171512}
+nav.top{margin:8px 0 0}
+ul{padding-left:22px}
+li{margin:4px 0}
+code{font-size:14px;background:#e0ddd6;padding:1px 5px;border-radius:4px;word-break:break-all}
+#en{margin-top:56px;padding-top:8px;border-top:1px solid #d6d2ca}

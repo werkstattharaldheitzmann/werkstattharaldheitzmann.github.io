@@ -1,10 +1,43 @@
 <!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Werkstatt – Software für die Motorradwerkstatt</title><link rel="stylesheet" href="style.css"></head>
+<title>Werkstatt – Software für die Motorradwerkstatt</title>
+<meta name="description" content="Werkstatt ist eine Software für eine Motorradwerkstatt: Kunden, Motorräder, Aufträge, Fotos und Rechnungen auf PC und Handy, mit Abgleich über das eigene Google Drive.">
+<link rel="stylesheet" href="style.css"></head>
 <body><main>
 <h1>Werkstatt</h1>
-<p>Werkstatt ist eine Software für eine einzelne Motorradwerkstatt: Kunden, Motorräder, Aufträge, Fotos und Rechnungen. Sie läuft auf dem PC der Werkstatt und auf dem Handy des Mechanikers.</p>
-<p>Wer möchte, kann die Daten über das eigene Google Drive zwischen PC und Handy abgleichen. Die Software legt dafür in Google Drive einen Ordner „Werkstatt-Daten“ an und sieht nur die Dateien, die sie selbst angelegt hat.</p>
-<p>Die Software wird nicht verkauft und ist nicht öffentlich erhältlich.</p>
-<nav><a href="datenschutz.html">Datenschutzerklärung</a></nav>
+<p class="lead">Werkstatt ist eine Software für die Motorradwerkstatt von Harald Heitzmann. Sie verwaltet Kunden, Motorräder, Aufträge, Fotos und Rechnungen, am PC im Büro und als App auf dem Handy in der Werkstatt.</p>
+<nav class="top"><a href="datenschutz.html">Datenschutzerklärung</a> · <a href="#en">English</a></nav>
+
+<h2>Wozu die App dient</h2>
+<ul>
+<li><strong>Annahme:</strong> Ein Motorrad wird am Handy angenommen, mit Foto vom Fahrzeugschein, Kilometerstand, Beschreibung des Auftrags, Fotos und Unterschrift des Kunden.</li>
+<li><strong>Aufträge:</strong> Arbeiten, Status und bestellte Teile zu jedem Auftrag, Fotos vorher und nachher.</li>
+<li><strong>Kunden und Motorräder:</strong> Kontaktdaten, Fahrzeugdaten wie die Fahrgestellnummer und Dokumente an einem Ort.</li>
+<li><strong>Rechnungen:</strong> Am PC wird aus dem Auftrag eine Rechnung als PDF, mit QR-Code zum Bezahlen.</li>
+<li><strong>Sicherung:</strong> Regelmäßige Sicherungen und ein Archiv aller Kunden auf dem PC.</li>
+</ul>
+
+<h2>Wofür die App Google verwendet</h2>
+<p>Damit PC und Handy denselben Stand haben, kann sich die Werkstatt mit ihrem eigenen Google-Konto anmelden. Die App legt dann in diesem Google Drive einen Ordner „Werkstatt-Daten“ an und speichert dort eine Kopie ihrer Daten.</p>
+<ul>
+<li><code>drive.file</code>: Die App sieht und ändert nur die Dateien, die sie selbst angelegt hat. Alle anderen Dateien im Google Drive bleiben für sie unsichtbar.</li>
+<li><code>openid</code> und <code>email</code>: Die App zeigt an, mit welchem Konto sie verbunden ist („verbunden als …“).</li>
+</ul>
+<p>Es gibt keinen Server des Herstellers. Die Daten liegen nur auf den Geräten der Werkstatt und in ihrem eigenen Google Drive. Details stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+<h2>Wer die App nutzt</h2>
+<p>Die App ist für eine einzelne Werkstatt gemacht und kostenlos. Diese Seite und die Datenschutzerklärung sind für alle ohne Anmeldung lesbar.</p>
+
+<h2>Kontakt</h2>
+<p>Harald Heitzmann, Motorradwerkstatt<br>E-Mail: <a href="mailto:werkstatt.haraldheitzmann@gmail.com">werkstatt.haraldheitzmann@gmail.com</a></p>
+
+<section id="en" lang="en">
+<h2>English</h2>
+<p><strong>Werkstatt</strong> is workshop software for Harald Heitzmann's motorcycle repair shop. It manages customers, motorcycles, repair orders, photos and invoices, on the office PC and as an Android app in the workshop.</p>
+<p><strong>Purpose:</strong> take in a motorcycle on the phone (registration document photo, mileage, job description, photos, customer signature), track work and parts for each order, and create PDF invoices on the PC.</p>
+<p><strong>Google data:</strong> the workshop can sign in with its own Google account to keep PC and phone in sync. The app stores a copy of its data in a folder “Werkstatt-Daten” in that Google Drive. It uses only the <code>drive.file</code> scope, so it can see and change only files it created itself, plus <code>openid</code> and <code>email</code> to show which account is connected. There is no developer server; data stays on the workshop's devices and in its own Google Drive. See the <a href="datenschutz.html#en">privacy policy</a>.</p>
+<p><strong>Contact:</strong> <a href="mailto:werkstatt.haraldheitzmann@gmail.com">werkstatt.haraldheitzmann@gmail.com</a></p>
+</section>
+
+<nav><a href="datenschutz.html">Datenschutzerklärung / Privacy policy</a></nav>
 </main></body></html>
